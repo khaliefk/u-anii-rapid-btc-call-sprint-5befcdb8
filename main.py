@@ -7,10 +7,7 @@ to /output/entry.txt. Deterministic, stdlib only, no network.
 
 import os
 
-CALL = (
-    "BTC breaks $42,000 within 48 hours toward $38,500: $3.6B flushed yet "
-    "79% of accounts stay long and ETFs sold $716M, so every bounce gets sold."
-)
+CALL = "BTC loses $41,666 after a failed $42,000 retest in 48h toward $38,500 Jan-24 low: 79% stay long post-$3.6B flush, so weekend stops cascade; void above $45k."
 
 
 def output_path() -> str:
